@@ -1987,7 +1987,21 @@ function renderHomeStats() { const el = $('#home-stats'); if (el) el.innerHTML =
    ===================================================================== */
 const STATS = { ga: 'G-QGXQRDQZ21', hosts: /^energy\.snu\.ac\.kr$|\.github\.io$/ };
 const VIEW_TITLES = { home: 'Home', research: 'Research', people: 'People', publications: 'Publications', join: 'Join us' };
-let statsOn = false, lastCounted = '';
+let statsOn = false, lastCounted = '', landed = false;
+/* Query string for the first view of a visit. It keeps utm_ tags (a QR code, a newsletter link). Visitors
+   from other snu.ac.kr sites, such as the department's profile page on me.snu.ac.kr, arrive with a referrer
+   that Google Analytics treats as part of this site, because the two share the snu.ac.kr domain, so their
+   visits show up without a source. Name the referring site as a referral campaign so they keep it. */
+function landingQuery() {
+  const q = new URLSearchParams(location.search);
+  if (![...q.keys()].some(k => k.startsWith('utm_'))) {
+    let host = '';
+    try { host = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) { /* unreadable referrer */ }
+    if (host && host !== location.hostname && /(^|\.)snu\.ac\.kr$/i.test(host)) { q.set('utm_source', host); q.set('utm_medium', 'referral'); }
+  }
+  const s = q.toString();
+  return s ? '?' + s : '';
+}
 function countView(name) {
   if (!STATS.ga || !STATS.hosts.test(location.hostname) || name === lastCounted) return;
   lastCounted = name;
@@ -2002,7 +2016,9 @@ function countView(name) {
   }
   statsOn = true;
   const base = location.origin + location.pathname.replace(/[^/]*$/, '');
-  window.gtag('event', 'page_view', { page_title: VIEW_TITLES[name] || name, page_location: base + (name === 'home' ? '' : name) });
+  const query = landed ? '' : landingQuery();
+  landed = true;
+  window.gtag('event', 'page_view', { page_title: VIEW_TITLES[name] || name, page_location: base + (name === 'home' ? '' : name) + query });
 }
 
 const VIEWS = ['home', 'research', 'people', 'publications', 'join'];
