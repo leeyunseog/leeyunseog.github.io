@@ -28,6 +28,140 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Noto+Sans+KR:wght@400;500;600&display=swap">
+<!-- Structured data for search engines: who the lab is, its PI and where it is. Not shown on the page. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ResearchOrganization",
+      "@id": "https://energy.snu.ac.kr/#lab",
+      "name": "Energy Device and Nano-Engineering Laboratory",
+      "alternateName": [
+        "EDNEL",
+        "에너지 디바이스 및 나노공학 연구실",
+        "에너지소자 및 나노공학 연구실",
+        "서울대학교 기계공학부 이윤석 교수 연구실",
+        "Yun Seog Lee Lab, Seoul National University"
+      ],
+      "url": "https://energy.snu.ac.kr/",
+      "logo": "https://energy.snu.ac.kr/img/logo.png",
+      "image": "https://energy.snu.ac.kr/img/og.jpg",
+      "description": "Energy Device and Nano-Engineering Laboratory (EDNEL) in the Department of Mechanical Engineering at Seoul National University develops the manufacturing processes behind solid-state batteries, perovskite optoelectronics, micro-LED displays, 2D material devices and next-generation semiconductors, through thin-film deposition, layer transfer, and precision stacking and bonding.",
+      "foundingDate": "2017",
+      "parentOrganization": {
+        "@type": "CollegeOrUniversity",
+        "name": "Department of Mechanical Engineering, Seoul National University",
+        "alternateName": "서울대학교 기계공학부",
+        "url": "https://me.snu.ac.kr/",
+        "parentOrganization": {
+          "@type": "CollegeOrUniversity",
+          "name": "Seoul National University",
+          "alternateName": "서울대학교",
+          "url": "https://www.snu.ac.kr/"
+        }
+      },
+      "founder": {
+        "@id": "https://energy.snu.ac.kr/#pi"
+      },
+      "employee": {
+        "@id": "https://energy.snu.ac.kr/#pi"
+      },
+      "knowsAbout": [
+        "All-solid-state batteries",
+        "Roll-to-roll lamination",
+        "Dry electrode processing",
+        "Lithium metal anodes",
+        "Satellite battery packs",
+        "Halide perovskite solar cells",
+        "Micro-LED displays",
+        "2D material devices",
+        "Ruddlesden-Popper perovskites",
+        "Neuromorphic computing",
+        "Electrochemical memory",
+        "Layer transfer",
+        "Hybrid bonding",
+        "Thin-film deposition",
+        "전고체전지",
+        "건식전극",
+        "페로브스카이트 태양전지",
+        "마이크로 LED",
+        "뉴로모픽 반도체",
+        "하이브리드 본딩"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1 Gwanak-ro, Gwanak-gu, Bldg. 302, Rm. 213-1",
+        "addressLocality": "Seoul",
+        "postalCode": "08826",
+        "addressCountry": "KR"
+      },
+      "location": {
+        "@type": "Place",
+        "name": "Seoul National University, Bldg. 302, Rm. 213-1",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 37.449506,
+          "longitude": 126.952332
+        }
+      },
+      "email": "leeyunseog@snu.ac.kr"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://energy.snu.ac.kr/#pi",
+      "name": "Yun Seog Lee",
+      "alternateName": "이윤석",
+      "jobTitle": "Professor",
+      "worksFor": {
+        "@id": "https://energy.snu.ac.kr/#lab"
+      },
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Seoul National University",
+        "url": "https://www.snu.ac.kr/"
+      },
+      "email": "leeyunseog@snu.ac.kr",
+      "url": "https://energy.snu.ac.kr/#people",
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Massachusetts Institute of Technology"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Stanford University"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Seoul National University"
+        }
+      ],
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ORCID",
+        "value": "0000-0002-2289-109X"
+      },
+      "sameAs": [
+        "https://orcid.org/0000-0002-2289-109X",
+        "https://scholar.google.com/citations?user=VFlbauYAAAAJ",
+        "https://me.snu.ac.kr/en/snu__professor/%EC%9D%B4%EC%9C%A4%EC%84%9D-lee-yun-seog/",
+        "https://www.linkedin.com/in/yun-seog-lee-9453157/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://energy.snu.ac.kr/#website",
+      "url": "https://energy.snu.ac.kr/",
+      "name": "Energy Device and Nano-Engineering Laboratory",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://energy.snu.ac.kr/#lab"
+      }
+    }
+  ]
+}
+</script>
 <style>
 /* Layout: one left-aligned column grid on a cool wafer-white ground. Color comes from lab photos, the logo gradient and the research-area keys; the rest is ink, hairlines and expanded type. */
 :root{
@@ -833,7 +967,7 @@ const PROCESSES = [
 // l: link, c: [cover label, link], f: [[feature label, link]], s: status, o: online date (ASAP, no volume yet),
 // k: key used by research areas.
 const PAPERS = [
-  { y: 2026, t: 'Crystalline NiO:N templating of uniformly anchored self-assembled monolayers for inverted perovskite solar cells', a: 'Y. Jung, G. W. Yoon, J. Park, D. W. Ko, O. Gong, J. H. Jung, H. Moon, H. S. Jung, Y. S. Lee', v: 'ACS Applied Materials & Interfaces', s: 'Accepted' },
+  { y: 2026, g: 'nion26', l: 'https://doi.org/10.1021/acsami.6c15759', o: 'November 10, 2026', t: 'Crystalline NiO:N templating of uniformly anchored self-assembled monolayers for inverted perovskite solar cells', a: 'Y. Jung, G. W. Yoon, J. Park, D. W. Ko, O. Y. Gong, J. H. Jung, H. Moon, H. S. Jung, Y. S. Lee', v: 'ACS Applied Materials & Interfaces' },
   { y: 2026, g: 'leaf26', l: 'https://doi.org/10.1021/acsenergylett.6c01999', o: 'October 5, 2026', t: 'Wireless monolithic tandem leaf for semi-artificial photosynthesis', a: 'M. Kim, J. Min, C. H. Kim, H.-W. Kim, D. Kim, Y. Han, Y. Jung, H. Choi, H. Song, H. Park, S.-J. Yeom, K. Seo, Y. S. Lee, Y. Kang, J. Y. Park, B. Shin, C. B. Park', v: 'ACS Energy Letters' },
   { y: 2026, g: 'joule26', k: 'joule26', t: 'Stress-coupled lithium transport in all-solid-state batteries', a: 'H. Kim, D. Kim, C. Nam, J. T. Kim, Y. Hwang, S. Hwang, S. Jo, S. Seo, H. You, E. Choi, Y. S. Chu, H.-G. Jung, M. Ge, Y. S. Lee, J. Lim', v: 'Joule', l: 'https://doi.org/10.1016/j.joule.2026.102680' },
   { y: 2026, cv: 'jmca-2026', g: 'jmca26', t: 'Phase-pure Ruddlesden-Popper interlayer formation via hybrid processing for efficient perovskite photovoltaics', a: 'J. Park, S. Kim, J. Lee, M. Choi, Y. S. Lee', v: 'Journal of Materials Chemistry A', d: '14, 39288', l: 'https://doi.org/10.1039/d6ta04632k', c: ['Back cover'] },
@@ -1180,7 +1314,7 @@ const JABBR = { 'Journal of Materials Chemistry A': 'J. Mater. Chem. A', 'Advanc
 /* Representative figure per paper (table-of-contents graphic, or Figure 1 where none exists),
    collected from the publishers' article pages. Size of the -lg file in px. */
 const TOC_DIM = {
-  leaf26: [520, 533], joule26: [996, 996], jmca26: [520, 231], sstr26: [1159, 1634], mspt26: [673, 189], dry26: [685, 271], adma26: [391, 347],
+  nion26: [520, 343], leaf26: [520, 533], joule26: [996, 996], jmca26: [520, 231], sstr26: [1159, 1634], mspt26: [673, 189], dry26: [685, 271], adma26: [391, 347],
   snpb26: [778, 158], vacuum26: [1200, 453], compstruct26: [1200, 852], tpv26: [685, 311], agcw26: [685, 374], pt26: [685, 254], cyclohexyl: [394,
   358], chelation25: [1200, 961], cofree25: [520, 304], sticker25: [1200, 635], ijpem25: [685, 400], ndoped24: [394, 362], kjche24: [685, 734],
   deint24: [394, 311], frac24: [394, 326], ichmt24: [1200, 997], polytest24: [1200, 558], mos2_24: [520, 181], msp24: [520, 297], fapbi3_24: [520,
