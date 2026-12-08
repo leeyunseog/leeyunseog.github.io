@@ -953,7 +953,8 @@ const PROCESSES = [
 // l: link, c: [cover label, link], f: [[feature label, link]], s: status, o: online date (ASAP, no volume yet),
 // k: key used by research areas.
 const PAPERS = [
-  { y: 2026, g: 'nion26', l: 'https://doi.org/10.1021/acsami.6c15759', o: 'November 10, 2026', t: 'Crystalline NiO:N templating of uniformly anchored self-assembled monolayers for inverted perovskite solar cells', a: 'Y. Jung, G. W. Yoon, J. Park, D. W. Ko, O. Y. Gong, J. H. Jung, H. Moon, H. S. Jung, Y. S. Lee', v: 'ACS Applied Materials & Interfaces' },
+  { y: 2026, t: 'Wafer-scale uniform graphene buffer layer on SiC by liquid-phase atomic-layer exfoliation for III–nitride remote epitaxy', a: 'S. Lee, J. Lee, D. Kim, S. H. Cho, J. Kim, J. Feng, H. I. Kim, J. Kim, C. Lim, Y. Ren, D. Lee, J.-E. Ryu, J. Choi, Y. Jang, H.-S. Park, Y.-K. Noh, H. Park, K. S. Kim, G.-C. Yi, Y. J. Hong, Y. S. Lee, H. Park, J. Kim', v: 'Advanced Materials', s: 'Accepted' },
+  { y: 2026, cv: 'acsami-2026b', g: 'nion26', l: 'https://doi.org/10.1021/acsami.6c15759', t: 'Crystalline NiO:N templating of uniformly anchored self-assembled monolayers for inverted perovskite solar cells', a: 'Y. Jung, G. W. Yoon, J. Park, D. W. Ko, O. Y. Gong, J. H. Jung, H. Moon, H. S. Jung, Y. S. Lee', v: 'ACS Applied Materials & Interfaces', d: '18 (46)', c: ['Supplementary cover', 'https://pubs.acs.org/toc/aamick/18/46'] },
   { y: 2026, g: 'leaf26', l: 'https://doi.org/10.1021/acsenergylett.6c01999', o: 'October 5, 2026', t: 'Wireless monolithic tandem leaf for semi-artificial photosynthesis', a: 'M. Kim, J. Min, C. H. Kim, H.-W. Kim, D. Kim, Y. Han, Y. Jung, H. Choi, H. Song, H. Park, S.-J. Yeom, K. Seo, Y. S. Lee, Y. Kang, J. Y. Park, B. Shin, C. B. Park', v: 'ACS Energy Letters' },
   { y: 2026, g: 'joule26', k: 'joule26', t: 'Stress-coupled lithium transport in all-solid-state batteries', a: 'H. Kim, D. Kim, C. Nam, J. T. Kim, Y. Hwang, S. Hwang, S. Jo, S. Seo, H. You, E. Choi, Y. S. Chu, H.-G. Jung, M. Ge, Y. S. Lee, J. Lim', v: 'Joule', l: 'https://doi.org/10.1016/j.joule.2026.102680' },
   { y: 2026, cv: 'jmca-2026', g: 'jmca26', t: 'Phase-pure Ruddlesden-Popper interlayer formation via hybrid processing for efficient perovskite photovoltaics', a: 'J. Park, S. Kim, J. Lee, M. Choi, Y. S. Lee', v: 'Journal of Materials Chemistry A', d: '14, 39288', l: 'https://doi.org/10.1039/d6ta04632k', c: ['Back cover'] },
@@ -1291,7 +1292,7 @@ const AREA_PHOTOS = { bat: 'battery-cyclers', opt: 'solar-simulator', twod: 'afm
    img/covers/ (<cv>.webp is 300 px wide, <cv>-lg.webp is the size below); no cv means the
    cover is not out yet and a placeholder is shown. */
 const COVER_DIM = {
-  'jmca-2026': [472, 618], 'aenm-2026': [800, 1055], 'acsami-2026': [800, 1064], 'small-2025': [761, 1000], 'solrrl-2025': [755, 1000], 'small-2024': [800, 1052], 'aenm-2024': [800, 1052], 'aelm-2021': [800, 1051], 'aenm-2021': [800, 1052], 'acsami-2021': [800, 1064], 'aenm-2016': [800, 1055], 'adma-2014': [800, 1067]
+  'acsami-2026b': [800, 1064], 'jmca-2026': [472, 618], 'aenm-2026': [800, 1055], 'acsami-2026': [800, 1064], 'small-2025': [761, 1000], 'solrrl-2025': [755, 1000], 'small-2024': [800, 1052], 'aenm-2024': [800, 1052], 'aelm-2021': [800, 1051], 'aenm-2021': [800, 1052], 'acsami-2021': [800, 1064], 'aenm-2016': [800, 1055], 'adma-2014': [800, 1067]
 };
 const JABBR = { 'Journal of Materials Chemistry A': 'J. Mater. Chem. A', 'Advanced Energy Materials': 'Adv. Energy Mater.',
   'ACS Applied Materials & Interfaces': 'ACS Appl. Mater. Interfaces', 'Advanced Electronic Materials': 'Adv. Electron. Mater.',
